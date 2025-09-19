@@ -1,0 +1,53 @@
+/* Global reset */
+* { box-sizing: border-box; margin:0; padding:0; font-family: Inter, Arial, sans-serif; }
+
+/* Layout */
+.wrap { width: 92%; max-width: 1000px; margin: 0 auto; }
+
+/* Header */
+.site-header { background: linear-gradient(90deg,#0066ff,#0099ff); color:#fff; padding:14px 0; box-shadow: 0 3px 12px rgba(0,0,0,0.08); margin-bottom:18px; }
+.site-header .logo { font-size:22px; font-weight:700; color:#fff; text-decoration:none; }
+.site-header .nav { float:right; }
+.site-header .nav a { color:#fff; margin-left:18px; text-decoration:none; font-weight:600; }
+.site-header::after { content:''; display:block; clear:both; }
+
+/* Main card */
+.card { background:#fff; padding:20px; border-radius:10px; box-shadow: 0 6px 20px rgba(20,30,50,0.04); margin-bottom:20px; }
+
+/* Headings */
+h2 { font-size:20px; margin-bottom:12px; color:#111; }
+
+/* Buttons */
+.btn { display:inline-block; background:#007bff; color:#fff; padding:8px 12px; border-radius:8px; text-decoration:none; border:none; cursor:pointer; }
+.btn.ghost { background:transparent; color:#007bff; border:1px solid #dbe9ff; }
+.btn.small { padding:6px 8px; font-size:14px; }
+
+/* Forms */
+.form-card, .form { width:100%; }
+.form-card { max-width:700px; margin:18px auto; }
+.form { display:block; }
+.form input[type="text"], .form input[type="password"], .form textarea { width:100%; padding:12px; margin:10px 0; border-radius:8px; border:1px solid #e6eefc; background:#fbfdff; }
+.form textarea { min-height:140px; resize:vertical; }
+.form .btn { width:100%; margin-top:8px; }
+
+/* Messages */
+.msg { padding:8px 10px; border-radius:6px; margin-bottom:12px; }
+.msg.error { background:#ffecec; color:#c0392b; border:1px solid #f5c6cb; }
+.msg.success { background:#e9f8ee; color:#1e7a3a; border:1px solid #c7e6cf; }
+.muted { color:#6b7280; margin-top:12px; }
+
+/* Post */
+.post { padding:14px 0; border-bottom:1px solid #f1f5f9; }
+.post-title { font-size:18px; font-weight:700; margin-bottom:6px; color:#0f172a; }
+.post-meta { font-size:13px; color:#6b7280; margin-bottom:10px; }
+.post-body { color:#334155; margin-bottom:10px; white-space:pre-wrap; }
+.post-actions .link { color:#007bff; margin-right:12px; text-decoration:none; }
+
+/* Footer */
+.site-footer { background:#0b1220; color:#fff; padding:14px 0; margin-top:18px; text-align:center; border-top:1px solid rgba(255,255,255,0.03); }
+
+/* Responsive */
+@media (max-width:768px){
+  .site-header .nav { float:none; margin-top:10px; text-align:right; }
+  .site-header .logo { display:inline-block; }
+}
